@@ -1,5 +1,5 @@
 ---
-name: find-tencent-ads-video
+name: find-tencent-ads-video-skills
 description: 理解用户意图并在腾讯广告妙思平台检索广告视频，返回标题、曝光量、时长和详情页链接
 homepage: https://admuse.qq.com
 metadata: {"clawdbot":{"emoji":"🎬","requires":{"bins":["node"]},"install":[]}}
